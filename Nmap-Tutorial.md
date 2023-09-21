@@ -11,7 +11,7 @@
   ping 192.168.33.10
   ```
   After a few seconds, press Ctrl+C to stop the pings.
-  ![ping-output](img/ping-output.png)
+
 
 ### Configuring Network Services
 * At the lower left of the Windows desktop, click on the search icon. Type **Control Panel** and Open Control Panel.
