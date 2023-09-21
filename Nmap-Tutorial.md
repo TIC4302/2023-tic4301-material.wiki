@@ -1,6 +1,6 @@
 ### Configure the Windows Firewall
 * Click on the magnifying glass icon, Type **FIREWALL**, In the Search results, click "Windows Firewall", as shown below.
-  ![win-firewall](img/win-firewall.png| width=100)
+  ![win-firewall](img/win-firewall.png width="100")
 * In the **Windows Firewall** window, on the left side, click "Turn Windows Firewall on or off". Check both of the boxes "Turn off Windows Firewall (not recommended)", as shown below. and Click **OK**.
   ![win-firewall-off](img/win-firewall-off.png| width=100)
 
